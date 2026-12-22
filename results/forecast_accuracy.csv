@@ -1,0 +1,9 @@
+window,method,wape,bias,wape_A,wape_B,wape_C
+validation,Naive (last week),0.9783,0.0161,0.8788,1.1472,1.3222
+validation,4-week moving average,0.9106,0.0801,0.8097,1.0834,1.257
+validation,Exponential smoothing,0.923,0.1626,0.8179,1.1032,1.2833
+validation,Seasonal exponential smoothing,0.8264,0.0321,0.722,0.9949,1.204
+holdout,Naive (last week),0.8392,-0.0104,0.7618,0.9171,1.1359
+holdout,4-week moving average,0.7281,-0.0387,0.6521,0.8017,1.0247
+holdout,Exponential smoothing,0.6981,-0.0664,0.623,0.774,0.9854
+holdout,Seasonal exponential smoothing,0.7395,0.0497,0.6625,0.8101,1.0462
